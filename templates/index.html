@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Code Review</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI-Powered Code Review</h1>
+    </header>
+
+    <main>
+      <div class="left">
+        <label for="filename">Filename</label>
+        <input id="filename" type="text" placeholder="example.py" />
+        <label for="code">Code</label>
+        <textarea id="code" placeholder="# Paste your Python code here"></textarea>
+        <div class="controls">
+          <input id="use_ai" type="checkbox" /> <label for="use_ai">Use AI review</label>
+          <button id="run">Run Review</button>
+          <input id="fileinput" type="file" accept=".py" />
+        </div>
+        <div id="status" class="status"></div>
+      </div>
+      <div class="right">
+        <h2>Report</h2>
+        <div id="report"></div>
+        <button id="downloadBtn" style="display:none">Download JSON report</button>
+      </div>
+    </main>
+  </div>
+  <script src="/static/main.js"></script>
+</body>
+</html>
